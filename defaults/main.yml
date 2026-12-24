@@ -5,7 +5,7 @@ vim_pathogen_install_origin: internet  # or local
 # internet: server of the plugins, to replace with a mirror which keeps the same paths (<owner>/<plugin>)
 vim_pathogen_plugins_base_url: "https://github.com"
 vim_pathogen_url: "https://raw.githubusercontent.com/tpope/vim-pathogen/{{ _vim_pathogen_commit }}/autoload/pathogen.vim"
-# local: folder of the controller with one archive per plugin (nerdtree.tar.gz, vim-airline.tar.gz...), as given by
+# local: folder of the controller with one archive per plugin (<name>.tar.gz, the name used in the lists of plugins: nerdtree.tar.gz...), as given by
 # https://github.com/<owner>/<plugin>/archive/HEAD.tar.gz, and pathogen.vim (RedHat family)
 vim_pathogen_plugins_local_files: "~/Downloads/shared-files/{{ role_path | basename }}/pathogen_plugins"
 
